@@ -1,6 +1,21 @@
 {
-  "checkedAt": "2026-10-19T07:21:26.257Z",
+  "checkedAt": "2026-11-30T11:08:44.000Z",
   "news": [
+    {
+      "title": "Written warning issued over falsified drinking water records",
+      "date": "25 November 2026",
+      "url": "https://www.taumataarowai.govt.nz/home/articles/written-warning-issued-over-falsified-drinking-water-records"
+    },
+    {
+      "title": "Five years of stronger protections for New Zealand's drinking water",
+      "date": "12 November 2026",
+      "url": "https://www.taumataarowai.govt.nz/home/articles/five-years-of-stronger-protections-for-new-zealands-drinking-water"
+    },
+    {
+      "title": "Taupō steps up drinking water protection",
+      "date": "21 October 2026",
+      "url": "https://www.taumataarowai.govt.nz/home/articles/taupo-steps-up-drinking-water-protection"
+    },
     {
       "title": "Keeping people safe when their drinking water isn’t",
       "date": "6 October 2026",
@@ -64,25 +79,68 @@
   ],
   "projects": [
     {
+      "owner": "Taupō District Council",
+      "url": "https://www.taupodc.govt.nz/council/projects/motuoapa-water-treatment-plant",
+      "title": "Motuoapa Water Treatment Plant",
+      "date": "",
+      "summary": "Construction of the new Motuoapa Water Treatment Plant has been completed, with the official opening taking place in October 2026.",
+      "verbatim": true
+    },
+    {
+      "owner": "Watercare",
+      "url": "https://www.watercare.co.nz/home/projects-and-updates/projects-around-auckland/motions-wastewater-catchment-improvements-project",
+      "title": "Motions wastewater catchment improvements project",
+      "date": "",
+      "summary": "Working to stop overflows between the central motorway junction and Western Springs Stadium.",
+      "verbatim": true
+    },
+    {
+      "owner": "Christchurch City Council",
+      "url": "https://www.ccc.govt.nz/services/water-and-drainage/wastewater/treatment-plants/christchurch-wastewater-treatment-plant/activated-sludge-reactor",
+      "title": "Christchurch Wastewater Treatment Plant: activated sludge reactor",
+      "date": "",
+      "summary": "We're replacing the fire-damaged trickling filters with an activated sludge reactor.",
+      "verbatim": true
+    },
+    {
       "owner": "Watercare",
       "url": "https://www.watercare.co.nz/home/about-us/latest-news-and-media/critical-renewals-under-way-at-Rosedale-Wastewater-Treatment-plant",
       "title": "Critical renewals under way at Rosedale Wastewater Treatment Plant",
-      "date": "",
-      "summary": "Watercare is working behind the scenes to deliver a complex $25 million renewal project at the Rosedale Wastewater Treatment Plant, upgrading critical infrastructure for the first time in 25 years."
+      "date": "2026-09-18",
+      "summary": "Watercare is working behind the scenes to deliver a complex $25 million renewal project at the Rosedale Wastewater Treatment Plant, upgrading critical infrastructure for the first time in 25 years.",
+      "verbatim": true
+    },
+    {
+      "owner": "Watercare",
+      "url": "https://www.watercare.co.nz/home/about-us/latest-news-and-media/building-for-growth-major-wastewater-upgrade-moves-into-next-phase-in-Pukekohe",
+      "title": "Building for growth: major wastewater upgrade moves into next phase in Pukekohe",
+      "date": "2026-09-07",
+      "summary": "Commuters can once again park outside Pukekohe Train Station as Watercare reaches another milestone in the $98.2 million Pukekohe North Wastewater Upgrades project.",
+      "verbatim": true
     },
     {
       "owner": "Watercare",
       "url": "https://www.watercare.co.nz/home/about-us/latest-news-and-media/major-milestone-reached-at-rosedale-wastewater-treatment-plant",
       "title": "Major milestone reached at Rosedale Wastewater Treatment Plant",
-      "date": "",
-      "summary": "Watercare has reached a major milestone in its $18 million Northern Interceptor connection project, part of the Rosedale Upgrade Programme."
+      "date": "2026-08-05",
+      "summary": "Watercare has reached a major milestone in its $18 million Northern Interceptor connection project, part of the Rosedale Upgrade Programme.",
+      "verbatim": true
     },
     {
-      "owner": "Christchurch City Council",
-      "url": "https://ccc.govt.nz/services/water-and-drainage/water-projects/akaroa-wastewater-scheme",
-      "title": "Akaroa reclaimed water treatment and reuse scheme",
-      "date": "",
-      "summary": "Council describes the amended irrigation-to-land option approved in April 2026. Open the current project page for decisions, costs and milestones."
+      "owner": "Kaipara District Council",
+      "url": "https://www.kaipara.govt.nz/news/post/1024-Kaiwaka-wastewater-treatment-plant-upgraded",
+      "title": "Kaiwaka wastewater treatment plant upgraded",
+      "date": "2026-08-04",
+      "summary": "Kaiwaka’s wastewater treatment plant is now using innovative New Zealand-developed technology that helps protect local waterways and the Kaipara Harbour during periods of heavy rain.",
+      "verbatim": true
+    },
+    {
+      "owner": "Watercare",
+      "url": "https://www.watercare.co.nz/home/about-us/latest-news-and-media/Watercare-launches-largest-infrastructure-investment-programme-in-its-history",
+      "title": "Watercare launches largest infrastructure investment programme in its history",
+      "date": "2026-07-30",
+      "summary": "Watercare today unveiled its $15.2 billion, 10-year capital investment programme – the largest long-term infrastructure programme in its history – providing greater certainty for customers, the construction sector and the wider infrastructure market.",
+      "verbatim": true
     },
     {
       "owner": "Christchurch City Council",
@@ -90,10 +148,14 @@
       "title": "Latest updates on the Wastewater Treatment Plant",
       "date": "",
       "summary": "Council maintains a rolling update page covering construction and operational progress at Christchurch’s wastewater treatment plant."
+    },
+    {
+      "owner": "Christchurch City Council",
+      "url": "https://ccc.govt.nz/services/water-and-drainage/water-projects/akaroa-wastewater-scheme",
+      "title": "Akaroa reclaimed water treatment and reuse scheme",
+      "date": "",
+      "summary": "Council describes the amended irrigation-to-land option approved in April 2026. Open the current project page for decisions, costs and milestones."
     }
   ],
-  "warnings": [
-    "Christchurch City Council: an owner page could not be refreshed.",
-    "Christchurch City Council: an owner page could not be refreshed."
-  ]
+  "warnings": []
 }

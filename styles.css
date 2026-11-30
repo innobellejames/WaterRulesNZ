@@ -138,3 +138,50 @@
 .wr-consent ~ .wr-feedback{display:none}
 @media (max-width:640px){.wr-consent{bottom:8px;left:8px;right:8px}.wr-feedback{right:10px;bottom:10px}}
 :root[data-theme=dark] .wr-btn-main{color:#0b1f1d}
+
+/* WaterRules NZ home water sections */
+.hw-page .lead{max-width:66ch}
+.hw-card{--ovl-c:var(--teal)}
+.hw-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.hw-calc{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start;margin:22px 0 10px}
+.hw-panel{border:1px solid var(--line);background:var(--surface,#fff);border-radius:12px;padding:18px 20px}
+.hw-h{font-size:19px;margin:4px 0 6px}
+.hw-panel .filters{margin:10px 0 14px}
+.hw-row{display:flex;flex-wrap:wrap;gap:12px 16px}
+.hw-num{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:700;color:var(--ink);min-width:150px;flex:1 1 150px}
+.hw-num span{color:var(--muted);font-weight:600}
+.hw-num input[type=number]{font:inherit;font-weight:600;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:100%;box-sizing:border-box}
+.hw-num input[type=range]{width:100%;accent-color:var(--teal)}
+.hw-acts{display:grid;gap:12px;margin-top:10px}
+.hw-act{border:1px solid var(--line);border-radius:10px;padding:10px 14px 12px;margin:0;min-width:0}
+.hw-act legend{font-weight:800;font-size:14.5px;padding:0 6px;color:var(--ink)}
+.hw-act legend small{font-weight:600;color:var(--muted)}
+.hw-src{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.hw-src a{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.hw-result{position:sticky;top:84px;border:2px solid var(--teal);background:var(--soft);border-radius:12px;padding:18px 18px 14px}
+.hw-k{margin:10px 0 2px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hw-k:first-child{margin-top:0}
+.hw-v{margin:0;font-size:22px;font-weight:800;color:var(--ink)}
+.hw-days{margin:0;font-size:30px;line-height:1.15;font-weight:800;color:var(--teal)}
+.hw-sub{margin:4px 0 0;font-size:13.5px;color:var(--muted)}
+.hw-bars{display:grid;gap:6px;margin:14px 0 6px}
+.hw-bar{display:grid;grid-template-columns:1fr auto;grid-template-areas:"l v" "b b";gap:2px 8px;font-size:12.5px}
+.hw-bar span{grid-area:l;color:var(--ink)}
+.hw-bar b{grid-area:v;color:var(--ink)}
+.hw-bar i{grid-area:b;display:block;height:7px;border-radius:4px;background:var(--teal)}
+.hw-emerg{margin-top:12px;padding-top:8px;border-top:1px solid var(--line)}
+.hw-emerg p:not(.hw-k){margin:4px 0;font-size:14px;color:var(--ink)}
+.hw-link{display:block;margin-top:10px;background:none;border:0;padding:0;color:var(--teal);font:inherit;font-weight:800;font-size:14px;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.hw-note{font-size:13.5px;color:var(--muted);max-width:70ch}
+.hw-tip{margin:22px 0 6px;border:1px dashed var(--teal);border-radius:12px;padding:14px 18px;background:var(--surface,#fff)}
+.hw-tip p{margin:0 0 4px}
+.hw-tip a{color:var(--teal);font-weight:700}
+.hw-ideas{margin:14px 0 6px;padding:0;list-style:none;counter-reset:hw;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.hw-ideas li{counter-increment:hw;border:1px solid var(--line);background:var(--surface,#fff);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.hw-ideas li::before{content:counter(hw);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--surface,#fff);font-weight:800;font-size:13px}
+.hw-ideas strong{font-size:15.5px;color:var(--ink)}
+.hw-ideas span{font-size:14px;color:var(--muted);line-height:1.5}
+.hw-ideas a{font-size:13px;color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.hw-ideas .hw-link{margin-top:0;font-size:13px}
+@media (max-width:860px){.hw-calc{grid-template-columns:1fr}.hw-result{position:static;order:-1}}
+.hw-page .ovl-ask{margin-top:18px}
