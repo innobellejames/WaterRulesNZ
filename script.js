@@ -345,13 +345,40 @@ var WR_TANK_ACT=[
 {id:`leak`,label:`Leaking toilet`,per:`house`,freq:0,fu:`day`,fl:`leaking toilets (0 or 1)`,lit:80,lu:`litres per day`,note:`“a leaking toilet can waste about 80 litres of water per day.”`,src:`WC`}];
 var WR_TANK_SIZES=[1000,3000,5000,10000,22500,25000,30000];
 function WRfmt(n){return Math.round(n).toLocaleString(`en-NZ`)}
+var WR_PIE_COL=[`#0f8a7e`,`#2f7fc1`,`#e08a2c`,`#7b5cc4`,`#d24b5e`,`#3c9e4c`,`#c29b00`,`#8f6a3e`,`#5d7f89`];
+function WRarc(cx,cy,r0,r1,a0,a1){let p=(r,a)=>[cx+r*Math.sin(a),cy-r*Math.cos(a)],l=a1-a0>Math.PI?1:0,[x0,y0]=p(r1,a0),[x1,y1]=p(r1,a1),[x2,y2]=p(r0,a1),[x3,y3]=p(r0,a0);return`M${x0} ${y0}A${r1} ${r1} 0 ${l} 1 ${x1} ${y1}L${x2} ${y2}A${r0} ${r0} 0 ${l} 0 ${x3} ${y3}Z`}
+function WRTankSvg({pct,litres,cap}){let p=Math.max(0,Math.min(100,pct)),dy=170*(1-p/100),low=p<20;
+return WRh(`svg`,{className:`hw-tank`+(low?` hw-low`:``),viewBox:`0 0 200 236`,role:`img`,"aria-label":`Tank ${Math.round(p)}% full, about ${WRfmt(litres)} litres`},
+WRh(`defs`,null,WRh(`clipPath`,{id:`wr-tank-clip`},WRh(`rect`,{x:30,y:40,width:140,height:170,rx:16}))),
+WRh(`ellipse`,{className:`hw-tank-lid`,cx:100,cy:40,rx:52,ry:9}),WRh(`rect`,{className:`hw-tank-cap`,x:86,y:24,width:28,height:12,rx:3}),
+WRh(`rect`,{className:`hw-tank-body`,x:30,y:40,width:140,height:170,rx:16}),
+WRh(`g`,{clipPath:`url(#wr-tank-clip)`},WRh(`g`,{className:`hw-water`,style:{transform:`translateY(${dy}px)`}},
+WRh(`path`,{className:`hw-wave hw-wave2`,d:`M-110 46 Q-82 36 -55 46 T0 46 T55 46 T110 46 T165 46 T220 46 T275 46 V400 H-110Z`}),
+WRh(`path`,{className:`hw-wave`,d:`M-110 44 Q-82 52 -55 44 T0 44 T55 44 T110 44 T165 44 T220 44 T275 44 V400 H-110Z`})),
+...[82,124,166].map(y=>WRh(`line`,{key:y,className:`hw-rib`,x1:30,x2:170,y1:y,y2:y}))),
+WRh(`rect`,{className:`hw-tank-edge`,x:30,y:40,width:140,height:170,rx:16}),
+...[[25,167.5],[50,125],[75,82.5]].map(([v,y])=>WRh(`g`,{key:v,className:`hw-tick`},WRh(`line`,{x1:170,x2:178,y1:y,y2:y}),WRh(`text`,{x:181,y:y+3.5},v,`%`))),
+WRh(`path`,{className:`hw-tap`,d:`M30 196 H14 V204 H22 V212`}),
+WRh(`text`,{className:`hw-tank-pct`,x:100,y:122,textAnchor:`middle`},Math.round(p),`%`),
+WRh(`text`,{className:`hw-tank-l`,x:100,y:142,textAnchor:`middle`},WRfmt(litres),` of `,WRfmt(cap),` L`))}
+function WRPie({rows,total,go}){let[hi,setHi]=(0,T.useState)(null),items=rows.map((r,i)=>({...r,c:WR_PIE_COL[i%WR_PIE_COL.length]})).filter(r=>r.day>0),a=0,cur=items.find(r=>r.a.id===hi);
+let jump=id=>{let el=document.getElementById(`hw-${id}`);if(el){el.scrollIntoView({behavior:`smooth`,block:`center`});let i=el.querySelector(`input`);i&&setTimeout(()=>i.focus({preventScroll:!0}),400)}};
+let slices=items.map(r=>{let f=r.day/total,a0=a,a1=a+f*2*Math.PI;a=a1;let on=hi===r.a.id,full=f>.9999;
+return WRh(`path`,{key:r.a.id,className:`hw-slice`+(on?` on`:``)+(hi&&!on?` dim`:``),d:full?WRarc(100,100,52,86,0,Math.PI)+WRarc(100,100,52,86,Math.PI,2*Math.PI-1e-4):WRarc(100,100,52,on?92:86,a0,a1),fill:r.c,tabIndex:0,role:`button`,"aria-label":`${r.a.label}: ${WRfmt(r.day)} litres a day, ${Math.round(f*100)}%`,onMouseEnter:()=>setHi(r.a.id),onMouseLeave:()=>setHi(null),onFocus:()=>setHi(r.a.id),onBlur:()=>setHi(null),onClick:()=>jump(r.a.id),onKeyDown:e=>{(e.key===`Enter`||e.key===` `)&&(e.preventDefault(),jump(r.a.id))}})});
+return WRh(`div`,{className:`hw-pie`},WRh(`p`,{className:`hw-k`},`Where your water goes each day`),
+WRh(`svg`,{viewBox:`0 0 200 200`,className:`hw-donut`},...slices,
+WRh(`text`,{className:`hw-pie-v`,x:100,y:cur?98:104,textAnchor:`middle`},cur?WRfmt(cur.day)+` L`:WRfmt(total)+` L`),
+WRh(`text`,{className:`hw-pie-l`,x:100,y:cur?116:122,textAnchor:`middle`},cur?Math.round(cur.day/total*100)+`% · `+cur.a.label.split(`:`)[0]:`per day`)),
+WRh(`ul`,{className:`hw-legend`},...items.map(r=>WRh(`li`,{key:r.a.id},WRh(`button`,{type:`button`,className:hi===r.a.id?`on`:``,onMouseEnter:()=>setHi(r.a.id),onMouseLeave:()=>setHi(null),onFocus:()=>setHi(r.a.id),onBlur:()=>setHi(null),onClick:()=>jump(r.a.id)},WRh(`i`,{style:{background:r.c}}),WRh(`span`,null,r.a.label.split(`:`)[0]),WRh(`b`,null,Math.round(r.day/total*100),`%`))))),
+WRh(`p`,{className:`hw-sub`},`Hover or tap a slice to see it. Click to change that activity.`))}
 function WRTanks({onNavigate:go}){
 let[size,setSize]=(0,T.useState)(25000),[custom,setCustom]=(0,T.useState)(``),[fill,setFill]=(0,T.useState)(100),[people,setPeople]=(0,T.useState)(3),[rain,setRain]=(0,T.useState)(0),
-[vals,setVals]=(0,T.useState)(()=>Object.fromEntries(WR_TANK_ACT.map(a=>[a.id,{freq:a.freq,lit:a.lit,mins:a.mins||0}])));
+[look,setLook]=(0,T.useState)(0),[vals,setVals]=(0,T.useState)(()=>Object.fromEntries(WR_TANK_ACT.map(a=>[a.id,{freq:a.freq,lit:a.lit,mins:a.mins||0}])));
 let num=(v,min,max)=>{let n=parseFloat(v);return isFinite(n)?Math.min(max,Math.max(min,n)):0};
 let cap=custom!==``?num(custom,0,10000000):size,litres=cap*num(fill,0,100)/100,p=Math.max(1,Math.round(num(people,1,50)));
 let rows=WR_TANK_ACT.map(a=>{let v=vals[a.id],per=a.id===`shower`?v.freq*v.mins*v.lit:v.freq*v.lit,day=(a.per===`person`?per*p:per)/(a.fu===`week`?7:1);return{a,day:Math.max(0,day)}});
 let total=rows.reduce((s,r)=>s+r.day,0),net=total-num(rain,0,1e6),days=net>0?litres/net:Infinity,max=Math.max(1,...rows.map(r=>r.day));
+let maxLook=days===Infinity?30:Math.max(1,Math.min(365,Math.ceil(days))),lk=Math.min(num(look,0,365),maxLook),left=net>0?Math.max(0,litres-net*lk):Math.min(cap,litres+(-net)*lk);
 let set=(id,k,v)=>setVals(o=>({...o,[id]:{...o[id],[k]:num(v,0,100000)}}));
 let field=(a,k,label,step)=>WRh(`label`,{className:`hw-num`,key:k},WRh(`span`,null,label),WRh(`input`,{type:`number`,min:0,step:step||1,inputMode:`decimal`,value:vals[a.id][k],onChange:e=>set(a.id,k,e.target.value)}));
 let big=rows.slice().sort((x,y)=>y.day-x.day).filter(r=>r.day>0).slice(0,2).map(r=>r.a.label.toLowerCase());
@@ -370,15 +397,15 @@ WRh(`label`,{className:`hw-num`},WRh(`span`,null,`How full is it? (${num(fill,0,
 WRh(`label`,{className:`hw-num`},WRh(`span`,null,`People in your household`),WRh(`input`,{type:`number`,min:1,max:50,step:1,inputMode:`numeric`,value:people,onChange:e=>setPeople(e.target.value)})),
 WRh(`label`,{className:`hw-num`},WRh(`span`,null,`Rain coming in (litres per day, optional)`),WRh(`input`,{type:`number`,min:0,step:10,inputMode:`numeric`,value:rain,onChange:e=>setRain(e.target.value)}))),
 WRh(`h2`,{className:`hw-h`},`2. How your household uses water`),
-WRh(`div`,{className:`hw-acts`},...WR_TANK_ACT.map(a=>WRh(`fieldset`,{className:`hw-act`,key:a.id},
+WRh(`div`,{className:`hw-acts`},...WR_TANK_ACT.map(a=>WRh(`fieldset`,{className:`hw-act`,key:a.id,id:`hw-`+a.id},
 WRh(`legend`,null,a.label,a.per===`person`?WRh(`small`,null,` · per person`):WRh(`small`,null,` · whole household`)),
 WRh(`div`,{className:`hw-row`},a.id===`drink`?null:field(a,`freq`,a.fl,a.id===`leak`?1:0.5),a.id===`shower`?field(a,`mins`,`minutes per shower`,0.5):null,field(a,`lit`,a.lu,0.5)),
 WRh(`p`,{className:`hw-src`},a.note,` `,WRh(`a`,{href:WRHW_SRC[a.src][1],target:`_blank`,rel:`noopener noreferrer`},WRHW_SRC[a.src][0])))))),
 WRh(`aside`,{className:`hw-result`,"aria-live":`polite`},
-WRh(`p`,{className:`hw-k`},`Water in your tank`),WRh(`p`,{className:`hw-v`},WRfmt(litres),` L`),
+WRh(WRTankSvg,{pct:cap>0?left/cap*100:0,litres:left,cap}),WRh(`label`,{className:`hw-look`},WRh(`span`,null,lk===0?`Today`:`After ${lk} day${lk===1?``:`s`}`),WRh(`input`,{type:`range`,min:0,max:maxLook,step:1,value:lk,"aria-label":`Look ahead in days`,onChange:e=>setLook(e.target.value)}),WRh(`small`,null,`Slide to watch the tank go down`)),
 WRh(`p`,{className:`hw-k`},`Your household uses about`),WRh(`p`,{className:`hw-v`},WRfmt(total),` L a day`),WRh(`p`,{className:`hw-sub`},`That is about ${WRfmt(total/p)} L per person per day.`),
 WRh(`p`,{className:`hw-k`},`Your tank would last`),WRh(`p`,{className:`hw-days`},dayTxt),
-WRh(`div`,{className:`hw-bars`},...rows.filter(r=>r.day>0).map(r=>WRh(`div`,{className:`hw-bar`,key:r.a.id},WRh(`span`,null,r.a.label),WRh(`i`,{style:{width:Math.max(3,r.day/max*100)+`%`}}),WRh(`b`,null,WRfmt(r.day),` L`)))),
+total>0?WRh(WRPie,{rows,total,go}):null,
 big.length?WRh(`p`,{className:`hw-sub`},`Your biggest uses are ${big.join(` and `)}.`):null,
 WRh(`div`,{className:`hw-emerg`},WRh(`p`,{className:`hw-k`},`If you only used emergency amounts`),
 WRh(`p`,null,`At 3 L per person per day: `,WRh(`b`,null,WRfmt(litres/(3*p)),` days`)),
