@@ -1,0 +1,344 @@
+{
+ "status": "available",
+ "source": "https://hinekorako.taumataarowai.govt.nz/publicregister/laboratories/",
+ "checkedAt": "2026-12-14T12:04:19.628Z",
+ "records": [
+  {
+   "id": "10b18974-fe40-ec11-8c62-00224815a8eb",
+   "name": "ALS Environmental NZ (Hamilton)",
+   "city": "Hamilton",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "63d4426b-6643-ec11-8c62-002248113165",
+   "name": "ALS Environmental NZ (Hawke's Bay)",
+   "city": "Hastings",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "cdd4e51e-a142-ec11-8c62-002248113f13",
+   "name": "Aqualab",
+   "city": "Auckland",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "07c9500c-6343-ec11-8c62-002248113f13",
+   "name": "Ashburton District Council Laboratory",
+   "city": "Ashburton",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "9fdab11a-6543-ec11-8c62-002248113f13",
+   "name": "Awanui Labs Timaru",
+   "city": "Timaru",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "fdc8d412-e8e7-ef11-9342-0022489419f2",
+   "name": "Bactosure Solutions Limited",
+   "city": "Wellington",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "00db4621-6343-ec11-8c62-002248113165",
+   "name": "Bay of Plenty Regional Council",
+   "city": "Whakatane",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "67f76764-6343-ec11-8c62-002248113f13",
+   "name": "Cawthron Institute",
+   "city": "Nelson",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "11839089-6343-ec11-8c62-002248113f13",
+   "name": "Central Environmental Laboratories",
+   "city": "Hokowhitu",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "bcefdca8-6343-ec11-8c62-002248113f13",
+   "name": "Christchurch City Council Laboratory",
+   "city": "Christchurch",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "5dc9d744-147f-ec11-8d21-00224810448a",
+   "name": "ESR (Institute of Environmental Science & Research Ltd)",
+   "city": "Christchurch",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water specialist laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "893f0bda-6343-ec11-8c62-002248113165",
+   "name": "Eurofins ELS - Dunedin",
+   "city": "Dunedin",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "f72f3d54-ba00-ed11-82e6-002248934c07",
+   "name": "Eurofins ELS - Hawke's Bay",
+   "city": "Hawkes Bay",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "3579274b-6743-ec11-8c62-002248113f13",
+   "name": "Eurofins ELS - Invercargill",
+   "city": "Invercargill",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "e7631e7f-6743-ec11-8c62-002248113165",
+   "name": "Eurofins ELS - Queenstown",
+   "city": "Queenstown",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "9b0f76e0-6343-ec11-8c62-002248113165",
+   "name": "Eurofins ELS - Wellington",
+   "city": "Lower Hutt",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "71818b00-6443-ec11-8c62-002248113f13",
+   "name": "Eurofins Food Analytics NZ Ltd",
+   "city": "Auckland",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "9cf10c2a-6443-ec11-8c62-002248113f13",
+   "name": "Eurofins Food Analytics NZ Ltd",
+   "city": "Taupo",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "5a8413f4-6343-ec11-8c62-002248113165",
+   "name": "Eurofins Food Analytics NZ Ltd -  Christchurch",
+   "city": "Rolleston",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "00209442-6443-ec11-8c62-002248113165",
+   "name": "Far North Lab Ltd",
+   "city": "Taipa",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "ea07036a-6443-ec11-8c62-002248113f13",
+   "name": "Fonterra Ltd",
+   "city": "Temuka",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "a93ffb8e-6443-ec11-8c62-002248113165",
+   "name": "IAWAI Flowing Waters Laboratory",
+   "city": "Hamilton",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "fd7a68da-6443-ec11-8c62-002248113f13",
+   "name": "ICS Group Ltd",
+   "city": "Stratford",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "d59965e0-6443-ec11-8c62-002248113f13",
+   "name": "Invercargill City Council Laboratory",
+   "city": "Invercargill",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "118f4ef6-6143-ec11-8c62-002248113165",
+   "name": "Kapiti Coast District Council Laboratory",
+   "city": "Paraparaumu",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "d30c32ff-6443-ec11-8c62-002248113165",
+   "name": "Linnaeus Laboratory",
+   "city": "Gisborne",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "d218fb2a-6543-ec11-8c62-002248113165",
+   "name": "MicroAquaTech",
+   "city": "Palmerston North",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "23621153-6543-ec11-8c62-002248113165",
+   "name": "New Zealand Institute for Earth Science Ltd",
+   "city": "Hamilton",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "c5c388c7-6343-ec11-8c62-002248113f13",
+   "name": "New Zealand Institute for Public Health and Forensic Science (PHF)",
+   "city": "Christchurch",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "d03e51b8-6343-ec11-8c62-002248113165",
+   "name": "Northland - Health NZ Dargaville Hospital Laboratory",
+   "city": "Dargaville",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "732b18a2-6443-ec11-8c62-002248113f13",
+   "name": "RJ Hill Laboratories Ltd (Hill Labs) Blenheim",
+   "city": "Blenheim",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "e95721b0-6443-ec11-8c62-002248113f13",
+   "name": "RJ Hill Laboratories Ltd (Hill Labs) Christchurch",
+   "city": "Christchurch",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "a21258c6-6443-ec11-8c62-002248113f13",
+   "name": "RJ Hill Laboratories Ltd (Hill Labs) Hamilton",
+   "city": "Hamilton",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "032f1178-6543-ec11-8c62-002248113165",
+   "name": "Rotorua Lakes Council Laboratory",
+   "city": "Rotorua",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "bf9cf0bb-6543-ec11-8c62-002248113f13",
+   "name": "SGS New Zealand Ltd",
+   "city": "Westport",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "04429f71-b755-ee11-be6f-002248933ae4",
+   "name": "Tatua Co-operative Dairy Company Ltd",
+   "city": "Morrinsville",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "a38ef6e3-6543-ec11-8c62-002248113f13",
+   "name": "Tauranga City Council Laboratory",
+   "city": "Tauranga",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "74adfd44-6343-ec11-8c62-002248113165",
+   "name": "Ventia New Zealand Operations Limited",
+   "city": "Kaikohe",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "03ecfaf3-6543-ec11-8c62-002248113165",
+   "name": "Verum Group Ltd",
+   "city": "Greymouth",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "7f109cbe-6c43-ec11-8c62-002248113f13",
+   "name": "Wairoa District Council Laboratory",
+   "city": "Wairoa",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Level 2 Recognised laboratory (transitional)",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "7a10e390-6743-ec11-8c62-002248113165",
+   "name": "Watercare Services Limited",
+   "city": "Auckland",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  },
+  {
+   "id": "5634c70b-5243-ec11-8c62-002248113f13",
+   "name": "Whangarei District Council Laboratory",
+   "city": "Whangarei",
+   "ianzStatus": "Operative",
+   "accreditationClass": "Drinking water laboratory",
+   "checkedAt": "2026-12-14T12:04:19.628Z"
+  }
+ ],
+ "message": "42 laboratory records copied from the HineKōrako public register on 2026-12-14. Select the exact laboratory and city; test-specific scope requires separate evidence."
+}
