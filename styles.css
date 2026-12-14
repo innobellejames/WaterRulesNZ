@@ -218,3 +218,31 @@
 .hw-legend b{font-size:12.5px}
 .hw-page .ovl-ask{margin-top:18px}
 .hw-donut .hw-slice:focus,.hw-donut .hw-slice:focus-visible{outline:none!important}
+/* About: who runs the site + feedback form */
+.wr-me{margin:26px 0 30px;display:grid;gap:22px}
+.wr-me-card{display:grid;grid-template-columns:84px 1fr;gap:22px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);padding:24px 26px}
+.wr-me-badge{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:var(--surface,#fff);font-weight:800;font-size:28px;letter-spacing:.04em}
+.wr-me-card h2{margin:2px 0 2px}
+.wr-me-card p{line-height:1.65;max-width:70ch}
+.wr-me-quals{margin:0 0 10px;font-weight:700;color:var(--muted);letter-spacing:.04em;font-size:13.5px}
+.wr-me-note{border-left:3px solid var(--teal);padding-left:12px;color:var(--muted)}
+.wr-me-btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;background:var(--teal);color:var(--surface,#fff)!important;font:inherit;font-weight:800;font-size:14px;padding:10px 18px;cursor:pointer;text-decoration:none}
+.wr-me-btn.ghost{background:none;color:var(--teal)!important;border:1.5px solid var(--teal)}
+.wr-fb-form{border:2px solid var(--teal);border-radius:14px;background:var(--soft);padding:22px 26px;scroll-margin-top:90px}
+.wr-fb-form h2{margin:0 0 6px}
+.wr-fb-intro{margin:0 0 14px;color:var(--muted);max-width:72ch;line-height:1.6}
+.wr-fb-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.wr-fb-form label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:700;color:var(--ink)}
+.wr-fb-form label>span{color:var(--muted)}
+.wr-fb-wide{margin-top:12px}
+.wr-fb-form input,.wr-fb-form select,.wr-fb-form textarea{font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:100%;box-sizing:border-box}
+.wr-fb-form textarea{resize:vertical;line-height:1.5}
+.wr-fb-form small{font-weight:600;color:var(--muted);font-size:12px}
+.wr-fb-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:14px}
+.wr-fb-actions a{color:var(--teal);font-weight:700}
+.wr-fb-status{margin:12px 0 6px;font-weight:700;color:var(--ink)}
+.wr-fb-copy{margin-top:4px;font-size:13.5px!important}
+@media (max-width:700px){.wr-me-card{grid-template-columns:1fr;padding:20px}.wr-me-badge{width:64px;height:64px;font-size:22px}.wr-fb-grid{grid-template-columns:1fr}.wr-fb-form{padding:18px}}
+.wr-me .guide-links .wr-me-btn,.wr-fb-form .wr-me-btn{background:var(--teal)!important;color:var(--surface,#fff)!important;border:1.5px solid var(--teal)!important}
+.wr-me .guide-links .wr-me-btn.ghost{background:none!important;color:var(--teal)!important}
+.wr-me-card p{margin:0 0 12px}
