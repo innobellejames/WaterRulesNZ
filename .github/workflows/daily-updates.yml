@@ -1,0 +1,50 @@
+name: Daily official water updates
+on:
+  schedule:
+    - cron: '15 18 * * *' # 7:15 am NZDT (6:15 am NZST)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: daily-updates
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Remove old build files from the public site (safe to run every day)
+        run: |
+          git rm -q --ignore-unmatch -- 'SETUP-STEPS.txt' 'WaterRules-assets.zip' 'agentic:pdf-lib.esm.min.js' 'agentic:pdf-lib.esm.min.mjs' 'agentic:pdf.worker.min.mjs' 'app:globals.css' 'app:guide-page.tsx.txt' 'app:layout.tsx.txt' 'app:learning-data.json' 'app:learning-downloads.ts' 'app:learning-page.tsx.txt' 'app:page.tsx.txt' 'app:quiz-quote-share.tsx.txt' 'app:quiz-result-share.tsx.txt' 'app:share-file.ts' 'app:share-page.tsx.txt' 'daily-updates.yml' 'export-web:index.html' 'file.svg' 'globe.svg' 'issue-delivery.mjs' 'issue-service.mjs' 'laboratory-register-service.mjs' 'learning-data.json' 'package.json' 'page-view-service.mjs' 'rainfall-service.mjs' 'refresh-updates.mjs' 'regional-rainfall-service.mjs' 'server.mjs' 'updates-service.mjs' 'window.svg' 'x2' 'x3'
+      - name: Refresh official news and project updates
+        continue-on-error: true
+        run: node _scripts/refresh-updates.mjs
+      - name: Refresh the saved laboratory register
+        continue-on-error: true
+        run: node _scripts/refresh-laboratories.mjs
+      - name: Commit any changes
+        id: commit
+        run: |
+          git config user.name 'WaterRulesNZ updater'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add updates.json 2>/dev/null || true
+          git add laboratories.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes to publish."
+          else
+            git commit -m 'Refresh official water updates'
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Ask GitHub Pages to republish
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will publish on its own."
