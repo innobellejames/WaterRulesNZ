@@ -1,7 +1,7 @@
 {
  "status": "available",
  "source": "https://hinekorako.taumataarowai.govt.nz/publicregister/laboratories/",
- "checkedAt": "2026-12-22T23:10:58.066Z",
+ "checkedAt": "2026-12-23T23:00:12.031Z",
  "records": [
   {
    "id": "10b18974-fe40-ec11-8c62-00224815a8eb",
@@ -9,7 +9,7 @@
    "city": "Hamilton",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "63d4426b-6643-ec11-8c62-002248113165",
@@ -17,7 +17,7 @@
    "city": "Hastings",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "cdd4e51e-a142-ec11-8c62-002248113f13",
@@ -25,7 +25,7 @@
    "city": "Auckland",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "07c9500c-6343-ec11-8c62-002248113f13",
@@ -33,7 +33,7 @@
    "city": "Ashburton",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "9fdab11a-6543-ec11-8c62-002248113f13",
@@ -41,7 +41,7 @@
    "city": "Timaru",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "fdc8d412-e8e7-ef11-9342-0022489419f2",
@@ -49,7 +49,7 @@
    "city": "Wellington",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "00db4621-6343-ec11-8c62-002248113165",
@@ -57,7 +57,7 @@
    "city": "Whakatane",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "67f76764-6343-ec11-8c62-002248113f13",
@@ -65,7 +65,7 @@
    "city": "Nelson",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "11839089-6343-ec11-8c62-002248113f13",
@@ -73,7 +73,7 @@
    "city": "Hokowhitu",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "bcefdca8-6343-ec11-8c62-002248113f13",
@@ -81,7 +81,7 @@
    "city": "Christchurch",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "5dc9d744-147f-ec11-8d21-00224810448a",
@@ -89,7 +89,7 @@
    "city": "Christchurch",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water specialist laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "893f0bda-6343-ec11-8c62-002248113165",
@@ -97,7 +97,7 @@
    "city": "Dunedin",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "f72f3d54-ba00-ed11-82e6-002248934c07",
@@ -105,7 +105,7 @@
    "city": "Hawkes Bay",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "3579274b-6743-ec11-8c62-002248113f13",
@@ -113,7 +113,7 @@
    "city": "Invercargill",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "e7631e7f-6743-ec11-8c62-002248113165",
@@ -121,7 +121,7 @@
    "city": "Queenstown",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "9b0f76e0-6343-ec11-8c62-002248113165",
@@ -129,7 +129,7 @@
    "city": "Lower Hutt",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "71818b00-6443-ec11-8c62-002248113f13",
@@ -137,7 +137,7 @@
    "city": "Auckland",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "9cf10c2a-6443-ec11-8c62-002248113f13",
@@ -145,7 +145,7 @@
    "city": "Taupo",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "5a8413f4-6343-ec11-8c62-002248113165",
@@ -153,7 +153,7 @@
    "city": "Rolleston",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "00209442-6443-ec11-8c62-002248113165",
@@ -161,7 +161,7 @@
    "city": "Taipa",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "ea07036a-6443-ec11-8c62-002248113f13",
@@ -169,7 +169,7 @@
    "city": "Temuka",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "a93ffb8e-6443-ec11-8c62-002248113165",
@@ -177,7 +177,7 @@
    "city": "Hamilton",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "fd7a68da-6443-ec11-8c62-002248113f13",
@@ -185,7 +185,7 @@
    "city": "Stratford",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "d59965e0-6443-ec11-8c62-002248113f13",
@@ -193,7 +193,7 @@
    "city": "Invercargill",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "118f4ef6-6143-ec11-8c62-002248113165",
@@ -201,7 +201,7 @@
    "city": "Paraparaumu",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "d30c32ff-6443-ec11-8c62-002248113165",
@@ -209,7 +209,7 @@
    "city": "Gisborne",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "d218fb2a-6543-ec11-8c62-002248113165",
@@ -217,7 +217,7 @@
    "city": "Palmerston North",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "23621153-6543-ec11-8c62-002248113165",
@@ -225,7 +225,7 @@
    "city": "Hamilton",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "c5c388c7-6343-ec11-8c62-002248113f13",
@@ -233,7 +233,7 @@
    "city": "Christchurch",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "d03e51b8-6343-ec11-8c62-002248113165",
@@ -241,7 +241,7 @@
    "city": "Dargaville",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "732b18a2-6443-ec11-8c62-002248113f13",
@@ -249,7 +249,7 @@
    "city": "Blenheim",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "e95721b0-6443-ec11-8c62-002248113f13",
@@ -257,7 +257,7 @@
    "city": "Christchurch",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "a21258c6-6443-ec11-8c62-002248113f13",
@@ -265,7 +265,7 @@
    "city": "Hamilton",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "032f1178-6543-ec11-8c62-002248113165",
@@ -273,7 +273,7 @@
    "city": "Rotorua",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "bf9cf0bb-6543-ec11-8c62-002248113f13",
@@ -281,7 +281,7 @@
    "city": "Westport",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "04429f71-b755-ee11-be6f-002248933ae4",
@@ -289,7 +289,7 @@
    "city": "Morrinsville",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "a38ef6e3-6543-ec11-8c62-002248113f13",
@@ -297,7 +297,7 @@
    "city": "Tauranga",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "74adfd44-6343-ec11-8c62-002248113165",
@@ -305,7 +305,7 @@
    "city": "Kaikohe",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "03ecfaf3-6543-ec11-8c62-002248113165",
@@ -313,7 +313,7 @@
    "city": "Greymouth",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "7f109cbe-6c43-ec11-8c62-002248113f13",
@@ -321,7 +321,7 @@
    "city": "Wairoa",
    "ianzStatus": "Operative",
    "accreditationClass": "Level 2 Recognised laboratory (transitional)",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "7a10e390-6743-ec11-8c62-002248113165",
@@ -329,7 +329,7 @@
    "city": "Auckland",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   },
   {
    "id": "5634c70b-5243-ec11-8c62-002248113f13",
@@ -337,8 +337,8 @@
    "city": "Whangarei",
    "ianzStatus": "Operative",
    "accreditationClass": "Drinking water laboratory",
-   "checkedAt": "2026-12-22T23:10:58.066Z"
+   "checkedAt": "2026-12-23T23:00:12.031Z"
   }
  ],
- "message": "42 laboratory records copied from the HineKōrako public register on 2026-12-22. Select the exact laboratory and city; test-specific scope requires separate evidence."
+ "message": "42 laboratory records copied from the HineKōrako public register on 2026-12-23. Select the exact laboratory and city; test-specific scope requires separate evidence."
 }
